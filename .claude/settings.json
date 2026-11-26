@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -r \"^class \" /home/daniel/opt/hermespy-labtel/hermespy/core/*.py)",
+      "Bash(cmake --version)",
+      "Bash(g++ --version)",
+      "Bash(git submodule:*)",
+      "Bash(python3 -c \"import hermespy; print\\(hermespy.__version__\\)\")",
+      "Bash(conda info:*)",
+      "Bash(source /home/daniel/opt/hermespy-labtel/.venv/bin/activate)",
+      "Bash(pip list:*)",
+      "Bash(python3 -c \"from hermespy.core import Signal; print\\(''HermesPy OK''\\); from hermespy.simulation import Simulation; print\\(''Simulation OK''\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(grep -n \"^class AntennaArrayState\" /home/daniel/opt/hermespy-labtel/hermespy/core/*.py)",
+      "Read(//home/daniel/opt/hermespy-gfim/**)",
+      "Bash(/tmp/hermespy_mimo_exploration_report.txt:*)",
+      "Read(//tmp/**)",
+      "Bash(git push:*)"
+    ]
+  }
+}
